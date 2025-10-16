@@ -1,0 +1,37 @@
+.buttonGroup {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.buyButton,
+.sellButton {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 999px; /* Fully rounded */
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Darker green */
+.buyButton {
+  background-color: #14532d;
+  color: white;
+}
+
+.buyButton:hover {
+  background-color: #0e4022;
+}
+
+/* Darker red */
+.sellButton {
+  background-color: #7f1d1d;
+  color: white;
+}
+
+.sellButton:hover {
+  background-color: #661010;
+}
